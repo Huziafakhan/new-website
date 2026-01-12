@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huzaifa Khan | Full Professional Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <style>
+        :root { 
+            --primary: #00d2ff; 
+            --accent: #3a7bd5;
+            --bg: #020617; 
+            --card-bg: rgba(255, 255, 255, 0.03); 
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        body { background-color: var(--bg); color: white; line-height: 1.8; overflow-x: hidden; }
+
+        .tech-bg {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(rgba(2, 6, 23, 0.92), rgba(2, 6, 23, 0.92)), 
+                        url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover; background-position: center; z-index: -1;
+        }
+
+        nav { 
+            position: fixed; top: 0; width: 100%; padding: 1.2rem 8%; 
+            display: flex; justify-content: space-between; align-items: center;
+            background: rgba(2, 6, 23, 0.9); backdrop-filter: blur(15px); 
+            z-index: 1000; border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .logo { font-weight: 800; color: var(--primary); font-size: 1.4rem; letter-spacing: 1px; }
+        nav ul { display: flex; list-style: none; gap: 2rem; }
+        nav ul a { text-decoration: none; color: #94a3b8; transition: 0.3s; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; }
+        nav ul a:hover { color: var(--primary); }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 2rem; }
+        section { padding: 120px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        h2 { font-size: 2.5rem; margin-bottom: 3rem; color: var(--primary); border-left: 5px solid var(--primary); padding-left: 20px; }
+
+        .hero { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        .hero h1 { font-size: clamp(3.5rem, 10vw, 6rem); margin-bottom: 1rem; background: linear-gradient(45deg, #fff, var(--primary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        .full-card { 
+            background: var(--card-bg); padding: 3rem; border-radius: 15px; 
+            border: 1px solid rgba(255,255,255,0.1); margin-bottom: 2rem;
+        }
+        
+        .job-title { color: var(--primary); font-size: 1.6rem; font-weight: 700; margin-bottom: 5px; }
+        .company { color: #fff; font-size: 1.2rem; margin-bottom: 10px; display: block; }
+        .date { color: #64748b; font-size: 0.95rem; margin-bottom: 20px; display: block; }
+
+        ul.details-list { list-style: none; margin-top: 15px; }
+        ul.details-list li { margin-bottom: 12px; position: relative; padding-left: 25px; color: #cbd5e1; }
+        ul.details-list li::before { content: "⚡"; position: absolute; left: 0; color: var(--primary); font-size: 0.8rem; }
+
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px; }
+        .skill-item { background: rgba(0, 210, 255, 0.1); border: 1px solid rgba(0, 210, 255, 0.2); padding: 10px; border-radius: 8px; text-align: center; font-weight: 600; font-size: 0.9rem; }
+
+        .info-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .info-table td { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .info-label { color: var(--primary); font-weight: 700; width: 30%; }
+
+        footer { text-align: center; padding: 4rem 0; background: #01040a; }
+    </style>
+</head>
+<body>
+
+    <div class="tech-bg"></div>
+
+    <nav>
+        <div class="logo">HUZAIFA KHAN</div>
+        <ul>
+            <li><a href="#about">Bio</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div style="display: flex; flex-direction: column; align-items: center;">
+            <img src="C360_2018-12-03-06-45-09-037.jpg" alt="Huzaifa Khan Profile Picture" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary); margin-bottom: 20px;" data-aos="zoom-in">
+            <h1 data-aos="zoom-in">Huzaifa Khan</h1>
+            <p data-aos="fade-up" style="font-size: 1.5rem; color: #94a3b8;">Developer & IT Support Professional</p>
+        </div>
+    </section>
+
+    <div class="container">
+        
+        <section id="about" data-aos="fade-up">
+            <h2>About Me</h2>
+            <div class="full-card">
+                <p>
+                    I am Huzaifa Khan, from Morani Payeen, Timergara, Lower Dir. I completed my Matriculation with good grades from Ideal Public School, followed by FSc from Islamia Model College, Balambat, Lower Dir. I pursued my higher education in Computer Science and successfully completed my BS degree from Shaheed Benazir Bhutto University, Sheringal, Upper Dir.
+                    <br><br>
+                    Currently, I am serving as a Project Associate at the Performance Management & Reforms Unit (PMRU), Office of the Chief Secretary, Government of Khyber Pakhtunkhwa. In this role, I work as a Developer and IT Support professional, contributing to system development, technical support, and digital transformation initiatives.
+                    <br><br>
+                    I am passionate about software development, IT systems, networking, and emerging technologies, and I aim to leverage my technical skills to support efficient, secure, and modern digital solutions within government and enterprise environments.
+                </p>
+                <table class="info-table">
+                    <tr><td class="info-label">Date of Birth</td><td>06/01/2001</td></tr>
+                    <tr><td class="info-label">Nationality</td><td>Pakistani</td></tr>
+                    <tr><td class="info-label">CNIC / ID</td><td>15302-8357769-5</td></tr>
+                    <tr><td class="info-label">Current Role</td><td>Project Associate (Developer & IT Support)</td></tr>
+                </table>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Detailed Work Experience</h2>
+            
+            <div class="full-card" data-aos="fade-up">
+                <span class="job-title">Project Associate (Developer & IT Support)</span>
+                <span class="company">PMRU, Office of the Chief Secretary, Khyber Pakhtunkhwa</span>
+                <span class="date">Current (Performance Monitoring, Reforms, Data Collection)</span>
+                <ul class="details-list">
+                    <li>Contribute to the performance monitoring of all tiers of provincial government through ICT.</li>
+                    <li>Execute Reforms Implementation and Data Collection & Analysis.</li>
+                    <li>Support Digital Governance Initiatives across the province.</li>
+                    <li>Manage Citizen Feedback & Grievance Redressal systems.</li>
+                    <li>Configure enterprise networking hardware including Routers and Access Points.</li>
+                    <li>Coordinate technical reporting and dashboard updates via https://pmru.kp.gov.pk/</li>
+                </ul>
+            </div>
+
+            <div class="full-card" data-aos="fade-up">
+                <span class="job-title">Network Associate</span>
+                <span class="company">Khyber Teaching Hospital (KTH), Peshawar</span>
+                <span class="date">Professional Career History</span>
+                <ul class="details-list">
+                    <li>Maintained and optimized complex LAN/WAN infrastructure for a major medical facility.</li>
+                    <li>Troubleshot and configured enterprise-grade switches and routers.</li>
+                    <li>Provided comprehensive support for structured cabling systems.</li>
+                    <li>Actively participated in major Wi-Fi 6 and Fiber optic infrastructure upgrades.</li>
+                    <li>Assisted in implementing network security protocols and monitoring.</li>
+                    <li>Referenced at: https://kth.edu.pk/</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Educational Background</h2>
+            <div class="full-card" data-aos="fade-up">
+                <span class="job-title">Bachelor of Science in Computer Science</span>
+                <span class="company">Shaheed Benazir Bhutto University, Sheringal, Upper Dir</span>
+                <span class="date">Graduated: 2024 | CGPA: 2.89 / 4.00</span>
+            </div>
+            <div class="full-card" data-aos="fade-up">
+                <span class="job-title">Intermediate (FSc Pre-Engineering)</span>
+                <span class="company">Islamia Model College, Balambat, Lower Dir</span>
+                <span class="date">Graduated: 2019</span>
+            </div>
+            <div class="full-card" data-aos="fade-up">
+                <span class="job-title">Matriculation (Science)</span>
+                <span class="company">Ideal Public School and College, Timergara</span>
+                <span class="date">Completed with Distinction</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Major Thesis Project</h2>
+            <div class="full-card" data-aos="zoom-in">
+                <span class="job-title">Graph-Based Malware Detection via Deep Learning</span>
+                <span class="date">Duration: 01/12/2023 - 31/12/2024</span>
+                <ul class="details-list">
+                    <li>Developed an end-to-end malware detection system utilizing PSI (Program Semantics Information) graphs.</li>
+                    <li>Converted raw malware samples into mathematical graph formats for neural network processing.</li>
+                    <li>Applied deep learning classification to identify malicious patterns with high accuracy.</li>
+                    <li>Evaluated performance using Accuracy, Precision, Recall, and F1-Score metrics.</li>
+                    <li><strong>Technical Stack:</strong> Python, NetworkX, TensorFlow, Google Colab, IDA Pro, UPX, DIE.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Core Competencies</h2>
+            <div class="skills-grid">
+                <div class="skill-item">Cisco CCNA & CCNP</div>
+                <div class="skill-item">Huawei Cloud Computing</div>
+                <div class="skill-item">OSPF, BGP, EIGRP, RIP</div>
+                <div class="skill-item">Python (Deep Learning)</div>
+                <div class="skill-item">Keras & TensorFlow</div>
+                <div class="skill-item">Unifi 6 Pro Installation</div>
+                <div class="skill-item">Network Security</div>
+                <div class="skill-item">Fiber Optic Splicing</div>
+                <div class="skill-item">IT Solution Deployment</div>
+                <div class="skill-item">Microsoft Office Suite</div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact & Address</h2>
+            <div class="full-card" style="text-align: center;">
+                <p style="font-size: 1.2rem;"><strong>Email:</strong> Huzakhan1881@gmail.com</p>
+                <p style="font-size: 1.2rem;"><strong>Phone:</strong> +92 343 4047745</p>
+                <p style="font-size: 1.2rem; margin-top: 20px;"><strong>Permanent Address:</strong><br>
+                Morani Payeen, Timargara, Lower Dir, 18300, Pakistan</p>
+                <a href="https://www.linkedin.com/in/huzaifa-khan-4337702ab" class="btn" target="_blank" style="margin-top: 30px;">LinkedIn Profile</a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Huzaifa Khan | Developer & IT Support Associate</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>
